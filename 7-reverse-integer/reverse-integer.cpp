@@ -1,7 +1,6 @@
 class Solution {
 public:
-    int reverse(int x) 
-    {
+    int reverse(int x) {
         int ans =0;
         while(x!=0)
         {
@@ -13,5 +12,5 @@ public:
         x=x/10;
         }
         return ans;
-        }
+    }
 };
